@@ -7,9 +7,9 @@ export const profile = {
   intro:
     "Second-year Computer Science undergraduate at UCSC. I like building things for the web and learning how real software is designed.",
   
-  photo: "",
+  photo: "profile.jpg",
   
-  cv: "",
+  cv: "cv.pdf",
   about: [
     "I am a second-year BSc Computer Science student at the University of Colombo School of Computing (UCSC). Web development is the area I enjoy most, and I am currently working with my team on a Junior Staff Management System.",
     "Alongside coursework I have built a Monopoly game in C, written a Software Requirements Specification, and designed a course enrolment system. I am looking for internships where I can keep learning.",
