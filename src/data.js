@@ -7,7 +7,7 @@ export const profile = {
   intro:
     "Second-year Computer Science undergraduate at UCSC. I like building things for the web and learning how real software is designed.",
   
-  photo: "profile.jpg",
+  photo: "profile.jpeg",
   
   cv: "cv.pdf",
   about: [
